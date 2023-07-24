@@ -3,12 +3,18 @@ branches: {
   }
 fileChange:
   /README.en.md:
-    newFile: !uuid '341ae38a650213007f07d9f3a679c306d4d8a811'
-    oldFile: null
+    newFile: null
+    oldFile: !uuid '341ae38a650213007f07d9f3a679c306d4d8a811'
   /README.md:
-    newFile: !uuid 'b2e543537ba42f8ea08abdc21b1be4b1d99e3291'
+    newFile: !uuid 'adad6c37ca6e56f2b711eb3ce08d32871d101a42'
+    oldFile: !uuid 'b2e543537ba42f8ea08abdc21b1be4b1d99e3291'
+  /data.xls:
+    newFile: !uuid '9b3f66e96002e0136bc7a4b8b955a21e8911a775'
     oldFile: null
-gitCommitId: !uuid 'abb2f18b56f92bf1a54dde6b4421fb4ff2774159'
+  /license_plate_ownership.sql:
+    newFile: !uuid 'd4cd444c2737d8d220d9ac169d75a3784b804efc'
+    oldFile: null
+gitCommitId: !uuid '8debd0889c7461b03f954c16942f71fba401a5f3'
 renames: {
   }
-revisionId: 1
+revisionId: 2
